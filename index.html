@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trancea — Music streaming, refined</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Trancea home">
+  <img class="logoImg" src="assets/logo.png" alt="Trancea logo">
+  <span>Trancea</span>
+</a>
+
+
+      <button class="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+
+<nav class="navLinks" data-nav>
+  <a href="#plans">Plans</a>
+  <a href="faq.html">The Difference</a>
+  <a class="btn ghost" href="#plans">Choose A Plan</a>
+  <a class="btn ghost" href="login.html">Log in</a>
+  <a class="btn" href="signup.html">Sign up</a>
+</nav>
+
+
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="container">
+        <p class="kicker">Trancea • Music Streaming Concept</p>
+        <h1>Your Journey Begins Here.</h1>
+        <p class="sub">
+          A sleek listening experience designed for the artists.
+    
+        </p>
+
+        <div class="ctaRow">
+          <a class="btn" href="#plans">View plans</a>
+          <a class="btn ghost" href="faq.html">The Difference</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="plans">
+      <div class="container">
+        <h2 class="sectionTitle">Plans</h2>
+        <p class="sectionSub">
+          All Available Subscriptions
+        </p>
+
+        <div class="plans">
+          <div class="plan">
+            <h3>Free</h3>
+            <p class="price">$0</p>
+            <p>Try Trancea with basic listening and discovery.</p>
+            <ul class="list">
+              <li>Ad-supported sessions</li>
+              <li>Standard audio</li>
+              <li>Limited skips</li>
+            </ul>
+            <a class="btn ghost" href="login.html" aria-label="Choose Free plan">Choose Free</a>
+          </div>
+
+          <div class="plan featured">
+            <span class="badge">Most popular</span>
+            <h3>Premium</h3>
+            <p class="price">$11.99</p>
+            <p>Taking your streaming service to the next level.</p>
+            <ul class="list">
+              <li>No ads</li>
+              <li>Upload your own music and more.</li>
+              <li>Exclusive Sony product deals</li>
+            </ul>
+            <a class="btn" href="login.html" aria-label="Choose Premium plan">Choose Premium</a>
+          </div>
+
+          <div class="plan">
+            <h3>Artist</h3>
+            <p class="price">$15.99</p>
+            <p>Full access, exclusive offers, and more.</p>
+            <ul class="list">
+              <li>Unlimted Storage</li>
+              <li>Advanced tools</li>
+              <li>Early access features</li>
+            </ul>
+            <a class="btn ghost" href="login.html" aria-label="Choose Artist plan">Choose Artist</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footerRow">
+      <p>© <span id="year"></span> Trancea. Concept website for pitch.</p>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <a href="#plans">Plans</a>
+        <a href="faq.html">The Difference</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
+

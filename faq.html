@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trancea — The Difference</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Trancea home">
+  <img class="logoImg" src="assets/logo.png" alt="Trancea logo">
+  <span>Trancea</span>
+</a>
+
+
+      <button class="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+
+      <nav class="navLinks" data-nav>
+        <a href="index.html#plans">Plans</a>
+       
+        <a href="faq.html">The Difference</a>
+        <a class="btn ghost" href="index.html#plans">Choose A Plan</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="kicker">Trancea • The Difference</p>
+        <h1>Why is Trancea Different? </h1>
+        <p class="sub">
+          Trancea is the next step in the industry, offering many features, high quality audio, and addressing your needs. 
+        </p>
+
+        <div class="ctaRow">
+          <a class="btn" href="index.html#plans">View plans</a>
+          <a class="btn ghost" href="index.html">Back to home</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container faqWrap">
+        <h2 class="sectionTitle" style="text-align:center;">The Difference</h2>
+        <p class="sectionSub" style="text-align:center;">
+          Still skeptical? Here are some FAQ's!
+        </p>
+
+        <button class="faqQ" aria-expanded="false">What is Trancea?</button>
+        <div class="faqA" hidden>
+         Trancea is a music streaming service built with the artist in mind. A unique algorithm that promotes new music and industry recognition, 
+         allowing certain users to upload their music. 
+        </div>
+
+        <button class="faqQ" aria-expanded="false">What do users get with Premium?</button>
+        <div class="faqA" hidden>
+          Premium removes interruptions (no ads), allows users to upload their own songs, recieve access to exclusive Sony Electronic deals and an upgrade to storage.
+        </div>
+
+        <button class="faqQ" aria-expanded="false">What is the Artist plan?</button>
+        <div class="faqA" hidden>
+         The Artist plan is for those who are seeking recognition. Through this plan, your music can be selected to be placed on an exclusive tab for industry label's to review.
+         You will also recieve early
+         access to any future updates, as well as the option to press your music into a physical vinyl (additional purchases).
+
+        </div>
+
+        <div class="ctaRow" style="margin-top:22px; justify-content:flex-start;">
+          <a class="btn ghost" href="index.html">← Back to home</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footerRow">
+      <p>© <span id="year"></span> Trancea. Concept website for pitch.</p>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <a href="index.html#plans">Plans</a>
+        
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

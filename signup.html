@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trancea — Sign Up</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Trancea home">
+        <img class="logoImg" src="assets/logo.png" alt="Trancea logo">
+        <span>Trancea</span>
+      </a>
+
+      <button class="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+
+      <nav class="navLinks" data-nav>
+        <a href="index.html#plans">Plans</a>
+        <a href="faq.html">The Difference</a>
+        <a class="btn ghost" href="login.html">Log in</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="kicker">Account</p>
+        <h1>Create your account</h1>
+
+        <div class="authCard">
+          <form class="authForm">
+            <label class="field">
+              <span>Full name</span>
+              <input type="text" name="name" placeholder="Your name">
+            </label>
+
+            <label class="field">
+              <span>Email</span>
+              <input type="email" name="email" placeholder="you@example.com">
+            </label>
+
+            <label class="field">
+              <span>Password</span>
+              <input type="password" name="password" placeholder="••••••••">
+            </label>
+
+            <label class="field">
+              <span>Confirm password</span>
+              <input type="password" name="passwordConfirm" placeholder="••••••••">
+            </label>
+
+            <label class="field">
+              <span>Plan</span>
+              <select name="plan">
+                <option value="" disabled selected>Select a plan</option>
+                <option value="Free">Free</option>
+                <option value="Premium">Premium</option>
+                <option value="Artist">Artist</option>
+              </select>
+            </label>
+
+        <label class="checkboxRow">
+  <input type="checkbox" name="terms">
+  <span>
+    I agree to the Terms and Privacy Policy.
+  </span>
+</label>
+
+            <button class="btn" type="button">Sign up</button>
+
+            <p class="authNote">
+              Already have an account?
+              <a class="textLink" href="login.html">Log in</a>
+            </p>
+          </form>
+        </div>
+
+        <div class="ctaRow" style="margin-top:18px;">
+          <a class="btn ghost" href="index.html">Back to home</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footerRow">
+      <p>© <span id="year"></span> Trancea. Concept website for pitch</p>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <a href="index.html#plans">Plans</a>
+        <a href="faq.html">The Difference</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
